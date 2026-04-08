@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\views\\livro\\cadlivro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\views\\livro\\cadlivro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\gerenciaarquivos\\gerenciadorarquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\gerenciaarquivos\\gerenciadorarquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\repository\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\repository\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\repository\\contract\\ilivrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\repository\\contract\\ilivrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\models\\itens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\models\\itens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|c:\\users\\3mtec\\desktop\\emprestimo\\carrinhocompra\\carrinhocompra\\models\\emprestimo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F16DF62F-7B43-47D3-81F3-FAA5F6CABA41}|CarrinhoCompra\\CarrinhoCompra.csproj|solutionrelative:carrinhocompra\\models\\emprestimo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CadLivro.cshtml",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Views\\Livro\\CadLivro.cshtml",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Views\\Livro\\CadLivro.cshtml",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Views\\Livro\\CadLivro.cshtml",
+              "RelativeToolTip": "CarrinhoCompra\\Views\\Livro\\CadLivro.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T11:45:49.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Program.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Program.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Program.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:41:12.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Controllers\\LivroController.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Controllers\\LivroController.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Controllers\\LivroController.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Controllers\\LivroController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:18:56.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GerenciadorArquivo.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\GerenciaArquivos\\GerenciadorArquivo.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\GerenciaArquivos\\GerenciadorArquivo.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\GerenciaArquivos\\GerenciadorArquivo.cs",
+              "RelativeToolTip": "CarrinhoCompra\\GerenciaArquivos\\GerenciadorArquivo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:10:13.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Repository\\LivroRepository.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Repository\\LivroRepository.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Repository\\LivroRepository.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Repository\\LivroRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwE0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:21:28.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ILivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Repository\\Contract\\ILivroRepository.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Repository\\Contract\\ILivroRepository.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Repository\\Contract\\ILivroRepository.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Repository\\Contract\\ILivroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T12:29:46.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Emprestimo.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Emprestimo.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Models\\Emprestimo.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Emprestimo.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Models\\Emprestimo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T12:25:12.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Itens.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Itens.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Models\\Itens.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Itens.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Models\\Itens.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T12:22:00.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Livro.cs",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Livro.cs",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\Models\\Livro.cs",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\Models\\Livro.cs",
+              "RelativeToolTip": "CarrinhoCompra\\Models\\Livro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T12:18:59.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\appsettings.json",
+              "RelativeDocumentMoniker": "CarrinhoCompra\\appsettings.json",
+              "ToolTip": "C:\\Users\\3MTEC\\Desktop\\Emprestimo\\CarrinhoCompra\\CarrinhoCompra\\appsettings.json",
+              "RelativeToolTip": "CarrinhoCompra\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-27T12:15:10.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
